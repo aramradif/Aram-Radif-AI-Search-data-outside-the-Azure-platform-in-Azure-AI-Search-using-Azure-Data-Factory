@@ -1,0 +1,1 @@
+# Aram-Radif-AI-Search-data-outside-the-Azure-platform-in-Azure-AI-Search-using-Azure-Data-Factory
