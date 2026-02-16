@@ -1,5 +1,19 @@
 # Aram-Radif-AI-Search-data-outside-the-Azure-platform-in-Azure-AI-Search-using-Azure-Data-Factory
 
+AzureAI-Search-DataFactory/
+│
+├─ README.md
+├─ appsettings.json
+├─ Program.cs
+├─ ExponentialBackoff.cs
+├─ DataGenerator.cs
+├─ OptimizeDataIndexing/
+│   ├─ TestBatchSizesAsync.cs
+│   └─ IndexDataAsync.cs
+├─ SampleData/
+│   └─ customers.json
+└─ .gitignore
+
 # Azure AI Search Data Indexing using Azure Data Factory & Push API
 
 ## Overview
@@ -44,20 +58,6 @@ By the end, you'll learn to:
   "SearchServiceAdminApiKey": "<YOUR_ADMIN_KEY>",
   "SearchIndexName": "<YOUR_INDEX_NAME>"
 }
-
-AzureAI-Search-DataFactory/
-│
-├─ README.md
-├─ appsettings.json
-├─ Program.cs
-├─ ExponentialBackoff.cs
-├─ DataGenerator.cs
-├─ OptimizeDataIndexing/
-│   ├─ TestBatchSizesAsync.cs
-│   └─ IndexDataAsync.cs
-├─ SampleData/
-│   └─ customers.json
-└─ .gitignore
 
 --
 
